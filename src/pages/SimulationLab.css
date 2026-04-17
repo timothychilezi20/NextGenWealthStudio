@@ -1,0 +1,59 @@
+.lab {
+  padding: 40px;
+  font-family: "Inter", sans-serif;
+}
+
+/* INPUTS */
+.inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.inputs div {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* RESULTS */
+.results {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;
+}
+
+/* RECOMMENDATION */
+.recommendation {
+  margin-top: 30px;
+  padding: 20px;
+  background: #ede9fe;
+  border-radius: 12px;
+}
+
+/* EDUCATION */
+.education {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+.edu-card {
+  background: #f3f4f6;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+}
